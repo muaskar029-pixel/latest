@@ -1,4 +1,4 @@
-// Loads what the first paint does not need: js/latest.bundle.js?v=5 and htmx
+// Loads what the first paint does not need: js/latest.bundle.js?v=6 and htmx
 // (css/fonts.css is linked non-blocking in <head>). Paths are relative to this file.
 (function () {
   "use strict";
@@ -29,7 +29,7 @@
     if (document.readyState === "complete") htmx();
     else addEventListener("load", htmx, { once: true });
     add("script", {
-      src: new URL("latest.bundle.js?v=5", base).href,
+      src: new URL("latest.bundle.js?v=6", base).href,
       onload: function () {
         ready = true;
         document.removeEventListener("click", onClick, true);
